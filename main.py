@@ -2,6 +2,13 @@
 from ususarios import menu_acceso
 from clima import consultar_clima
 from historial import guardar_consulta, leer_historial
+from estadisticas import (
+    cantidad_consultas,
+    ciudad_mas_consultada,
+    temperatura_promedio,
+    humedad_promedio,
+    consultas_por_ciudad
+)
 
 
 def menu_principal(usuario):
@@ -49,7 +56,17 @@ def menu_principal(usuario):
                 print("No hay consultas registradas para esa ciudad.")
 
         elif opcion == "3":
-            print("Estadísticas: próximamente.")
+            print("\n===== ESTADÍSTICAS =====")
+            print("Total de consultas:", cantidad_consultas())
+            print("Ciudad más consultada:", ciudad_mas_consultada())
+            print("Temperatura promedio:", temperatura_promedio(), "°C")
+            print("Humedad promedio:", humedad_promedio(), "%")
+
+            print("\nConsultas por ciudad:")
+            conteo = consultas_por_ciudad()
+
+            for ciudad, cantidad in conteo.items():
+             print(ciudad, ":", cantidad)
 
         elif opcion == "4":
             print("¡Hasta luego!")
