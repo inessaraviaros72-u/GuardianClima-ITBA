@@ -2,3 +2,56 @@ NombreDeUsuario,Ciudad,Fecha/Hora,Temperatura_C,Condicion_Clima,Humedad_Porcenta
 usuario_prueba,San Salvador de Jujuy,06/12/2026 17:19:30,28.74,cielo claro,42,12.13
 Ine.478,San Salvador de Jujuy,06/12/2026 22:24:39,24.74,nubes,61,4.54
 Ine.478,Buenos Aires,07/12/2026 00:04:45,23.91,lluvia ligera,73,11.12
+Pau401,San Juan,15/11/2026 09:26:56,29.35,algo de nubes,31,12.46
+Meli.682,Buenos Aires,15/11/2026 11:45:30,25.34,cielo claro,58,1.73
+Agus_817,Ushuaia,15/11/2026 19:52:49,8.89,lluvia moderada,89,29.02
+Cami328,La Plata,16/11/2026 08:48:08,21.75,lluvia ligera,90,20.42
+Ale-302,Posadas,16/11/2026 11:00:39,28.11,algo de nubes,72,2.35
+Nahue513,Neuquén,16/11/2026 20:46:57,24.67,muy nuboso,38,20.36
+Gonza646,Salta,17/11/2026 14:20:02,29.07,muy nuboso,53,9.90
+Romi_141,Córdoba,17/11/2026 15:10:45,29.88,cielo claro,47,11.00
+Bruno135,Corrientes,17/11/2026 17:18:14,31.30,cielo claro,54,9.21
+Pablo-134,San Miguel de Tucumán,18/11/2026 15:30:05,30.86,cielo claro,55,8.84
+Vicky.605,San Juan,18/11/2026 17:27:10,31.17,nubes dispersas,27,14.65
+Pili.597,Neuquén,19/11/2026 09:38:59,20.48,llovizna ligera,37,13.02
+Lola.168,Corrientes,19/11/2026 17:08:59,26.91,lluvia moderada,67,9.76
+Maru_12,La Plata,19/11/2026 22:04:19,19.87,cielo claro,74,9.27
+Joaco.963,Neuquén,19/11/2026 22:05:48,21.22,algo de nubes,38,11.50
+Euge-682,Mendoza,20/11/2026 12:27:27,30.14,cielo claro,27,10.40
+Franco680,Córdoba,20/11/2026 13:01:49,29.19,algo de nubes,51,13.98
+Seba_101,Rosario,21/11/2026 04:24:18,19.50,cielo claro,82,10.44
+Rama_113,Bahía Blanca,21/11/2026 11:01:17,25.71,nubes dispersas,49,19.96
+Mati_156,La Plata,21/11/2026 19:24:58,23.81,cielo claro,70,9.69
+Leo-693,Córdoba,21/11/2026 20:36:59,24.51,cielo claro,53,14.93
+Fede_21,San Salvador de Jujuy,22/11/2026 13:27:59,24.24,lluvia ligera,67,11.24
+Santi_396,San Miguel de Tucumán,22/11/2026 19:28:39,28.46,algo de nubes,68,14.36
+Celi-54,Posadas,23/11/2026 10:11:20,26.75,cielo claro,74,6.99
+Mica_218,Neuquén,23/11/2026 12:53:11,30.20,cielo claro,30,28.12
+Juli_559,Comodoro Rivadavia,23/11/2026 16:49:27,22.88,cielo claro,28,21.29
+Gaston.175,La Plata,24/11/2026 04:48:38,18.39,algo de nubes,88,5.27
+Ivan608,Santa Fe,24/11/2026 15:09:57,26.38,tormenta,85,20.61
+Lucho95,Santa Fe,24/11/2026 17:25:32,28.95,cielo claro,48,10.97
+Belu-140,La Plata,25/11/2026 09:16:51,22.87,nubes,72,12.37
+Jime_586,Mendoza,25/11/2026 12:14:29,28.54,cielo claro,35,7.31
+Thiago895,Mendoza,25/11/2026 20:53:33,21.95,nubes dispersas,42,10.57
+Sofi.93,Rosario,26/11/2026 10:27:07,25.50,nubes,63,15.40
+Emi689,Santa Fe,27/11/2026 21:12:32,24.25,nubes,64,13.45
+Rocio-673,Córdoba,27/11/2026 21:30:01,21.04,lluvia ligera,68,9.07
+Valen.963,Rosario,28/11/2026 12:00:15,28.03,nubes dispersas,58,11.95
+Hernan-634,La Plata,28/11/2026 12:18:17,25.83,nubes dispersas,68,10.90
+Ana.895,Rosario,28/11/2026 15:02:27,29.96,algo de nubes,46,15.59
+Lu674,Corrientes,30/11/2026 14:35:54,32.12,cielo claro,66,9.71
+Aye.235,La Plata,30/11/2026 18:09:53,22.27,lluvia moderada,79,16.24
+Noe_888,Córdoba,30/11/2026 23:41:32,17.05,cielo claro,78,7.96
+Caro.896,Buenos Aires,01/12/2026 19:00:45,23.36,cielo claro,68,7.62
+Brenda_768,Salta,02/12/2026 11:40:24,26.69,cielo claro,53,11.50
+Martin840,La Plata,02/12/2026 11:50:44,22.33,lluvia moderada,89,9.13
+Flor_424,Buenos Aires,02/12/2026 12:48:05,28.31,nubes dispersas,51,11.73
+Facu-281,Salta,04/12/2026 21:06:42,18.85,tormenta,87,23.19
+Diego-699,Mar del Plata,05/12/2026 13:03:48,21.50,cielo claro,66,29.54
+Nico666,Salta,05/12/2026 23:30:37,16.78,cielo claro,78,14.60
+Dani.760,Rosario,06/12/2026 13:35:07,25.14,llovizna ligera,65,7.12
+usuario_prueba,San Salvador de Jujuy,06/12/2026 17:19:30,28.74,cielo claro,42,12.13
+Tomi-139,Bahía Blanca,06/12/2026 18:15:46,28.00,nubes dispersas,39,22.63
+Ine.478,San Salvador de Jujuy,06/12/2026 22:24:39,24.74,nubes,61,4.54
+Ine.478,Buenos Aires,07/12/2026 00:04:45,23.91,lluvia ligera,73,11.12
