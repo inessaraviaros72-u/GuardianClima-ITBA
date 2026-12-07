@@ -1,6 +1,8 @@
 
 import csv
 import os
+import secrets
+import string
 
 ARCHIVO_USUARIOS = "usuarios_simulados.csv"
 ENCABEZADOS_USUARIOS = ["username", "password_simulada"]
@@ -68,7 +70,23 @@ def validar_contrasena(password: str) -> tuple[bool, list[str]]:
 
     return len(errores) == 0, errores
 
+def generar_contrasena_segura():
+    caracteres = string.ascii_letters + string.digits + "!@#$%&*"
 
+    contrasena = [
+        secrets.choice(string.ascii_uppercase),
+        secrets.choice(string.ascii_lowercase),
+        secrets.choice(string.digits),
+        secrets.choice("!@#$%&*")
+    ]
+
+    contrasena += [
+        secrets.choice(caracteres) for _ in range(10)
+    ]
+
+    secrets.SystemRandom().shuffle(contrasena)
+
+    return "".join(contrasena)
 def iniciar_sesion() -> str | None:
     """
     Flujo de inicio de sesión.
@@ -93,7 +111,6 @@ def iniciar_sesion() -> str | None:
 def registrar_usuario() -> str | None:
     """
     Flujo de registro con validación de usuario único y contraseña segura.
-    Si tiene éxito, guarda el usuario y devuelve su username para hacer auto-login.
     """
     print("\n--- REGISTRAR NUEVO USUARIO ---")
     usuarios = cargar_usuarios()
@@ -117,12 +134,20 @@ def registrar_usuario() -> str | None:
         "  - Al menos un número o símbolo especial"
     )
 
-    while True:
-        password = input("\nIngresá una contraseña (o '0' para volver): ")
+    contrasena_sugerida = generar_contrasena_segura()
+    print(f"\nTe recomendamos esta contraseña segura: {contrasena_sugerida}")
+    usar_sugerida = input("¿Querés utilizarla? (s/n): ").strip().lower()
+
+    if usar_sugerida == "s":
+        password = contrasena_sugerida
+    else:
+        password = input("\nIngresá tu propia contraseña (o '0' para volver): ")
         if password == "0":
             return None
 
+    while True:
         es_valida, reglas_incumplidas = validar_contrasena(password)
+
         if es_valida:
             if guardar_usuario(username, password):
                 print(
@@ -133,10 +158,9 @@ def registrar_usuario() -> str | None:
 
         faltantes = ", ".join(reglas_incumplidas)
         print(f"\nTu contraseña no cumple con: {faltantes}.")
-        print(
-            "Para hacerla más robusta, considerá combinar una palabra con "
-            "mayúsculas, números y un símbolo (por ejemplo: Clima2026!)."
-        )
+        password = input("Ingresá otra contraseña (o '0' para volver): ")
+        if password == "0":
+            return None
 
 
 def menu_acceso() -> str | None:
