@@ -1,4 +1,4 @@
-
+from IA import obtener_consejo_ia
 from ususarios import menu_acceso
 from clima import consultar_clima
 from historial import guardar_consulta, leer_historial
@@ -34,7 +34,17 @@ def menu_principal(usuario):
                 print("Condición:", datos["condicion"])
                 print("Humedad:", datos["humedad"], "%")
                 print("Viento:", datos["viento_kmh"], "km/h")
+                print("\n===== CONSEJO DE IA =====")
 
+                consejo = obtener_consejo_ia(
+                    temperatura=datos["temperatura"],
+                    condicion_clima=datos["condicion"],
+                    viento_kmh=datos["viento_kmh"],
+                    humedad_porcentaje=datos["humedad"],
+                    ciudad=datos["ciudad"]
+                )
+
+                print(consejo)
                 guardar_consulta(usuario, datos)
                 print("Consulta guardada correctamente.")
 
