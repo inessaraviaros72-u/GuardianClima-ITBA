@@ -1,7 +1,7 @@
 
 from ususarios import menu_acceso
 from clima import consultar_clima
-from historial import guardar_consulta
+from historial import guardar_consulta, leer_historial
 
 
 def menu_principal(usuario):
@@ -32,7 +32,21 @@ def menu_principal(usuario):
                 print("Consulta guardada correctamente.")
 
         elif opcion == "2":
-            print("Historial: próximamente.")
+            ciudad = input("Ingresá una ciudad: ")
+
+            registros = leer_historial(usuario, ciudad)
+
+            if registros:
+                print("\n===== MI HISTORIAL =====")
+
+                for fila in registros:
+                    print("Fecha:", fila["Fecha/Hora"])
+                    print("Ciudad:", fila["Ciudad"])
+                    print("Temperatura:", fila["Temperatura_C"], "°C")
+                    print("Condición:", fila["Condicion_Clima"])
+                    print("-----------------------")
+            else:
+                print("No hay consultas registradas para esa ciudad.")
 
         elif opcion == "3":
             print("Estadísticas: próximamente.")
