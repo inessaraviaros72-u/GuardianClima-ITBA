@@ -1,6 +1,10 @@
 import requests
+import os
+from dotenv import load_dotenv
 
-API_KEY = "423dfe37f614781c537a372467056665"
+load_dotenv()
+
+API_KEY = os.getenv("API_KEY")
 
 
 def consultar_clima(ciudad):

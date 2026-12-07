@@ -1,3 +1,4 @@
 NombreDeUsuario,Ciudad,Fecha/Hora,Temperatura_C,Condicion_Clima,Humedad_Porcentaje,Viento_kmh
 usuario_prueba,San Salvador de Jujuy,06/12/2026 17:19:30,28.74,cielo claro,42,12.13
 Ine.478,San Salvador de Jujuy,06/12/2026 22:24:39,24.74,nubes,61,4.54
+Ine.478,Buenos Aires,07/12/2026 00:04:45,23.91,lluvia ligera,73,11.12
